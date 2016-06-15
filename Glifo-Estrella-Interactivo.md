@@ -72,4 +72,5 @@ Ejecute la aplicación en el botón **Sketch** -> **Ejecutar**, o en el botón c
 
 
 ![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/a536ac92de57e1ee9db9c0b6e39bdd0eo.png)
+
 [Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/a536ac92de57e1ee9db9c0b6e39bdd0eo.png)
