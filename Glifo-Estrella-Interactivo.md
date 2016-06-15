@@ -18,7 +18,7 @@
 **Parámetros de configuración**
 
 Para ejecutar la aplicación, es necesario cambiar la línea de código, tal y como aparece en la imagen.
-Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las línea 6 en el archivo **main.pde** donde aparece
+Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar la **línea 6** en el archivo **main.pde** donde aparece
 
     nEjemplo = [inserte número]
 
