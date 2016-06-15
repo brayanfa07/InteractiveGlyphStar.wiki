@@ -35,7 +35,7 @@ Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las l�
 
 **Se recomienda ejecutar la aplicación en el escritorio, debido a posibles problemas de incompatibilidad según el navegador que se utilice**
 
-Para ejecutar la aplicación en el escritorio, siga los siguientes pasos:
+##Para ejecutar la aplicación en el escritorio, siga los siguientes pasos:
 
    1.   Acceda a _bl.ocks.org_, en el enlace indicado anteriormente.
 ![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/e337a604db978b0564344ccf21bac7a9o.png)
