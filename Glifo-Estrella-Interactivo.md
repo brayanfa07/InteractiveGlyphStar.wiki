@@ -17,4 +17,4 @@ Para ejecutar la aplicación, es necesario cambiar las líneas de código, tal y
 Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las líneas donde aparece
 
     nEjemplo = [inserte número]
-
+![enter image description here](http://fotos.subefotos.com/508010a7b3aa25c80ddf76047cc93b9eo.png)
