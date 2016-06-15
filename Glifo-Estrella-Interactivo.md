@@ -17,10 +17,11 @@
 
 **Parámetros de configuración**
 
-Para ejecutar la aplicación, es necesario cambiar las líneas de código, tal y como aparece en la imagen.
-Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las líneas donde aparece
+Para ejecutar la aplicación, es necesario cambiar la línea de código, tal y como aparece en la imagen.
+Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las línea donde aparece
 
     nEjemplo = [inserte número]
+
 ![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/508010a7b3aa25c80ddf76047cc93b9eo.png)
 [Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/508010a7b3aa25c80ddf76047cc93b9eo.png)
 
@@ -33,7 +34,7 @@ Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las l�
 
 [Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/66c54eca377566390255189c96ce7f08/)
 
-**Se recomienda ejecutar la aplicación en el escritorio, debido a posibles problemas de incompatibilidad según el navegador que se utilice**
+**Se recomienda ejecutar la aplicación en el escritorio, debido a posibles problemas de incompatibilidad según el navegador que se utilice. Para la opción de seleccionar los glifos, espere 3 segundos para volver a seleccionar otro glifo y ver su detalle en demanda. En caso de tener problemas con la aplicación en el escritorio, vuelva a ejecutar el programa.**
 
 ##Para ejecutar la aplicación en el escritorio, siga los siguientes pasos:
 
