@@ -2,7 +2,7 @@
 
 **Antecedentes**: El diagrama de Glifo Estrella Interactivo se basa en la clase **VisualStruct** y en la clase **GlyphStar**, la cual son las que se emplean como base para generar las formas, por ejemplo, círculos, líneas, y etiquetas utilizados para la creación de los gráficos.
 
-**Implementación**: Se crea la clase **GlyphStar**, con modificaciones de Detalle en demanda, Filtrado, acercamiento y corrimiento. Como características se mencionan:
+**Implementación**: Se crea la clase **GlyphStar**, con modificaciones de _Detalle en demanda_, _Filtrado_, _Acercamiento_ y _Corrimiento_. Como características se mencionan:
 
  - Ventana con un máximo de 8 glifos.
  - Cada glifo posee un área y un color definido.
