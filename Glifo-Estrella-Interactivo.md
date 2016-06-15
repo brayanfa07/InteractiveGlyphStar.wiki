@@ -34,7 +34,7 @@ Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las l�
 
 [Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/66c54eca377566390255189c96ce7f08/)
 
-**Se recomienda ejecutar la aplicación en el escritorio, debido a posibles problemas de incompatibilidad según el navegador que se utilice. Para la opción de seleccionar los glifos, espere 3 segundos para volver a seleccionar otro glifo y ver su detalle en demanda. En caso de tener problemas con la aplicación en el escritorio, vuelva a ejecutar el programa.**
+**Se recomienda ejecutar la aplicación en el escritorio, debido a posibles problemas de incompatibilidad según el navegador que se utilice. En el escritorio, para la opción de seleccionar los glifos, espere 3 segundos para volver a seleccionar otro glifo y ver su detalle en demanda. En caso de tener problemas con la aplicación en el escritorio, vuelva a ejecutar el programa.**
 
 ##Para ejecutar la aplicación en el escritorio, siga los siguientes pasos:
 
