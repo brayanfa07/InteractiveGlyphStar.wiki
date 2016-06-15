@@ -48,3 +48,8 @@ Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las l�
    **3.**   Extraiga el archivo descomprimido en una carpeta fácil de accesar o buscar en la computadora.
 ![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/2dff8357eeb0d544a937bb91a944655bo.png)
 [Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/2dff8357eeb0d544a937bb91a944655bo.png)
+
+   **4.**   Cambie el nombre de la carpeta extraida por el nombre **main**.
+
+![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/858eb3c125f012d1dcb2bab3348e14c5o.png)
+[Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/858eb3c125f012d1dcb2bab3348e14c5o.png)
