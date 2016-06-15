@@ -37,29 +37,39 @@ Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las l�
 
 ##Para ejecutar la aplicación en el escritorio, siga los siguientes pasos:
 
-## - 1
+## 1
 Acceda a _bl.ocks.org_, en el enlace indicado anteriormente.
 
 ![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/e337a604db978b0564344ccf21bac7a9o.png)
 [Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/e337a604db978b0564344ccf21bac7a9o.png)
 
-   **2.**   Descargue el proyecto en un archivo ZIP.
+## 2
+Descargue el proyecto en un archivo ZIP.
 
 ![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/797896ea0b24500a471dbd747dd1e473o.png)
 [Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/797896ea0b24500a471dbd747dd1e473o.png)
 
-   **3.**   Extraiga el archivo descomprimido en una carpeta fácil de accesar o buscar en la computadora.
+## 3
+Extraiga el archivo descomprimido en una carpeta fácil de accesar o buscar en la computadora.
 
 ![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/2dff8357eeb0d544a937bb91a944655bo.png)
 [Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/2dff8357eeb0d544a937bb91a944655bo.png)
 
-   **4.**   Cambie el nombre de la carpeta extraida por el nombre **main**.
+## 4
+Cambie el nombre de la carpeta extraida por el nombre **main**.
 
 ![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/858eb3c125f012d1dcb2bab3348e14c5o.png)
 [Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/858eb3c125f012d1dcb2bab3348e14c5o.png)
 
-   **5.**   Abra el archivo **main.pde** con el programa de Processing 3 para Windows.
+## 5
+Abra el archivo **main.pde** con el programa de Processing 3 para Windows.
 
 ![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/7ccd729e3268c08f7a5b5fc76dc207b9o.png)
 [Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/7ccd729e3268c08f7a5b5fc76dc207b9o.png)
 
+## 6
+Ejecute la aplicación en el botón **Sketch** -> **Ejecutar**, o en el botón con forma de triángulo.
+
+
+![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/a536ac92de57e1ee9db9c0b6e39bdd0eo.png)
+[Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/a536ac92de57e1ee9db9c0b6e39bdd0eo.png)
