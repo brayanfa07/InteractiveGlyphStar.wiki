@@ -29,9 +29,9 @@ Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las l�
 
 
 
-[Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/e1db98f134f7c59d0f92b9c833040fde)
+[Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/66c54eca377566390255189c96ce7f08)
 
-[Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/e1db98f134f7c59d0f92b9c833040fde)
+[Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/66c54eca377566390255189c96ce7f08/)
 
 **Se recomienda ejecutar la aplicación en el escritorio, debido a posibles problemas de incompatibilidad según el navegador que se utilice**
 
