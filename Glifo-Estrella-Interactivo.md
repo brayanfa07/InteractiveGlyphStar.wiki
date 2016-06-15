@@ -74,7 +74,7 @@ Abra el archivo **main.pde** con el programa de Processing 3 para Windows.
 [Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/7ccd729e3268c08f7a5b5fc76dc207b9o.png)
 
 ## 6
-Ejecute la aplicación en el botón **Sketch** -> **Ejecutar**, o en el botón con forma de triángulo.
+Ejecute la aplicación en el botón **Sketch** -> **Ejecutar**, o click en el botón con forma de triángulo.
 
 
 ![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/a536ac92de57e1ee9db9c0b6e39bdd0eo.png)
