@@ -1,3 +1,7 @@
+![Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/369ed0b06f1ae86ec8ae7bfd9769215co.png)
+
+[Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/369ed0b06f1ae86ec8ae7bfd9769215co.png)
+
 ##Antecedentes, implementación y parámetros de configuración
 
 **Antecedentes**: El diagrama de Glifo Estrella Interactivo se basa en la clase **VisualStruct** y en la clase **GlyphStar**, la cual son las que se emplean como base para generar las formas, por ejemplo, círculos, líneas, y etiquetas utilizados para la creación de los gráficos.
@@ -26,4 +30,5 @@ Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las l�
 
 
 [Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/e1db98f134f7c59d0f92b9c833040fde)
+
 [Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/e1db98f134f7c59d0f92b9c833040fde)
