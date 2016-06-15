@@ -21,6 +21,9 @@ Es decir, para ejecutar el ejemplo n, para n = {1, 2, 3}, hay que cambiar las l�
 [Acceso a la imagen ampliada *aquí*](http://fotos.subefotos.com/508010a7b3aa25c80ddf76047cc93b9eo.png)
 
 
-[Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/e1db98f134f7c59d0f92b9c833040fde)
 
+
+
+
+[Acceso al Proyecto en *bl.ocks.org*](http://bl.ocks.org/brayanfa07/e1db98f134f7c59d0f92b9c833040fde)
 [Para acceder directamente al gráfico generado para el proyecto, dar clic aquí](http://bl.ocks.org/brayanfa07/raw/e1db98f134f7c59d0f92b9c833040fde)
